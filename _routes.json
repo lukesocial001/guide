@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "include": [
+    "/assets/wallet.mp4",
+    "/assets/create-community.mp4",
+    "/assets/join.mp4",
+    "/assets/join-v2.mp4",
+    "/assets/video-live.mp4",
+    "/assets/voice-room.mp4"
+  ],
+  "exclude": []
+}
